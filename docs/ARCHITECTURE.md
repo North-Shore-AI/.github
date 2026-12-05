@@ -757,4 +757,4 @@ The script parses:
 
 ---
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
